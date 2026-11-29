@@ -1,0 +1,2 @@
+JMdict dictionary data, copyright Electronic Dictionary Research and Development Group (EDRDG). Source: JMdict Simplified 3.6.2, 2026-11-23. Data adapted into compact search shards. License: Creative Commons Attribution-ShareAlike 4.0 International. https://www.edrdg.org/edrdg/licence.html
+https://github.com/scriptin/jmdict-simplified
